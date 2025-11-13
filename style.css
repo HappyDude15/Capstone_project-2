@@ -1,0 +1,64 @@
+.gradient-container {
+    background: linear-gradient(300deg, #00bfff, #171982, #1ec9e3);
+    background-size: 180% 180%;
+    animation: gradient-animation 10s ease infinite;
+}
+
+@keyframes gradient-animation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.gradient-container>* {
+    color: white;
+    opacity: 0.8;
+}
+
+@media (max-width:987px) {
+    .big {
+        visibility: hidden;
+        display: none
+    }
+}
+
+@media (min-width:987px) {
+    .small {
+        visibility: hidden;
+        display: none
+    }
+}
+
+.one {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 1fr;
+    gap: 1%
+}
+
+.one>* {
+    border-radius: 15px;
+    background-color: whitesmoke;
+    justify-content: center;
+}
+
+.two {
+    background-color: rgb(232, 231, 231);
+    border-radius: 15px;
+    padding: 5px
+}
+
+.three {
+    border-radius: 50%;
+}
+
+img {
+    border-radius: 5px;
+    max-height: 60vh;
+}
